@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cineview-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cineview
+  template:
+    metadata:
+      labels:
+        app: cineview
+    spec:
+      containers:
+        - name: cineview
+          image: cineview-galaxy-main
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80

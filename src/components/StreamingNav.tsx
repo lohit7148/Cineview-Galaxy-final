@@ -40,7 +40,7 @@ export const StreamingNav = ({ onSearch }: StreamingNavProps) => {
                 className={`text-foreground hover:text-primary transition-colors ${
                   location.pathname === '/' ? 'text-primary font-medium' : ''
                 }`}
-                onClick={() => navigate('/')}
+                onClick={() => navigate('/tv-shows')}
               >
                 Home
               </Button>
